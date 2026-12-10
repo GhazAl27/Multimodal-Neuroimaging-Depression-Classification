@@ -54,13 +54,14 @@ ADASYN yielded the highest observed mean macro-F1 score among the evaluated augm
 
 ## Software Requirements
 
-- Python 3.13.3
-- scikit-learn 1.6.1
-- imbalanced-learn 0.14.0
+The analyses were conducted using Python 3.13.3 with the following library versions:
+
 - NumPy 2.2.4
 - pandas 2.2.3
-- matplotlib
-- openpyxl
+- scikit-learn 1.6.1
+- imbalanced-learn 0.14.0
+- Matplotlib 3.10.1
+- openpyxl 3.1.5
 
 ## Usage
 
